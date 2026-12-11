@@ -1,13 +1,11 @@
 # Dan Bricker
 
-I built a clinical research program from scratch in 90 days, first-authored seven peer-reviewed papers in 18 months, and played three seasons of professional soccer before any of it.
+Dan was a sick kid with an autoimmune condition who grew up to be a professional athlete and a self-described health nut. He played three seasons of professional soccer, studied cognitive neuroscience and molecular biology at the University of Colorado Denver, and has spent his career since then on the place where medical science meets the business of delivering it.
 
-I run research operations at Universal Neurological Care in Jacksonville. The program I launched there in 2024 now runs six concurrent studies, enrolls more than 200 patients a year, and has never had an audit finding. I also brought in referral partnerships with Baptist Health and a Mayo Clinic-affiliated health system to support recruitment.
+He has a habit of building things that did not exist before he arrived. At Universal Neurological Care in Jacksonville, he started the practice's research program in 90 days and grew it to six IRB-approved studies without a single audit finding. He also built its wellness business, which grew from $76K in revenue in 2024 to $433K in 2025. Along the way, he published seven first-author papers in eighteen months.
 
-Before that, I led the clinical validation and launch of a TBI recovery product at Baseline Neuro, and the first inventory sold out in 24 hours. At Numinus I wrote a 200-page national training curriculum and certified more than 75 clinicians across eight states. In 2026 I stood up business development at VO Health, a proteomics company, and built a qualified pipeline of 75 accounts ahead of its Series A.
+Before that, he took a TBI recovery product at Baseline Neuro from concept to launch, and the first run sold out in a day. In 2026 he was the first commercial hire at VO Health, a proteomics startup, and had partners reserving tests before the product launched. He is also on the founding team at Frame Longevity, a concierge medicine membership in Aspen.
 
-Decile Group chose me for its Venture Capital Fellowship from more than 4,000 applicants. There I wrote sector investment memos and worked with limited partners on fund strategy. I am also on the founding team at Frame Longevity, where I led the investor pitch, and I am an MBA candidate and Merit Scholar at the University of Miami Herbert Business School, concentrating in finance.
-
-As an investor, I look hardest at precision and longevity medicine, metabolic health and nutrition, and autoimmune disease, the areas where good science still takes too long to reach patients. I am fluent in Spanish.
+Dan is now focused on investing. As a VC Lab fellow with Decile Group, he built a fund model and evaluated early-stage health companies, and he is earning his MBA in finance at the University of Miami Herbert Business School as a Merit Scholar. He pays closest attention to autoimmune disease, metabolic health and nutrition, and longevity medicine, the areas he knows as a patient, an athlete, and a researcher. He is fluent in Spanish.
 
 [Substack](https://substack.com/@danbricker1) · [danbricker.live](https://danbricker.live) · [LinkedIn](https://www.linkedin.com/in/dan-bricker-/)
