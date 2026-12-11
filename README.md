@@ -8,6 +8,6 @@ That work gave him unusual access. He has referral partners in three hospital sy
 
 His interest in autoimmune disease, metabolic health and longevity is personal. He was a sick kid with an autoimmune condition, went on to play professional soccer, and has been a health nut ever since.
 
-He is a VC Lab fellow with Decile Group, where he built a fund model and evaluated early-stage health companies, and a Merit Scholar in the finance MBA at the University of Miami Herbert Business School. He speaks fluent Spanish.
+He is now moving into investing. He is a Merit Scholar in the Professional MBA program at the University of Miami Herbert Business School, concentrating in finance and business economics and graduating in 2027, which gives him the financial training to pair with his operating record. He also spent a cohort as a VC Lab fellow with Decile Group, where he built a fund model and evaluated early-stage health companies.
 
 [Substack](https://substack.com/@danbricker1) · [danbricker.live](https://danbricker.live) · [LinkedIn](https://www.linkedin.com/in/dan-bricker-/)
