@@ -1,6 +1,6 @@
 # Dan Bricker
 
-Dan was a sick kid, with an autoimmune condition, and has been a health nut ever since. By his early twenties he was playing professional soccer. He spent those same years studying cognitive neuroscience and molecular biology at the University of Colorado Denver and working at Baseline Neuro, where he helped take a recovery product for traumatic brain injury from concept through clinical validation. The first run sold out in a day.
+Dan grew up a sick kid with several autoimmune conditions, and has been a health nut ever since. By his early twenties he was playing professional soccer. He spent those same years studying cognitive neuroscience and molecular biology at the University of Colorado Denver and working at Baseline Neuro, where he helped take a recovery product for traumatic brain injury from concept through clinical validation. The first run sold out in a day.
 
 When his playing career ended, he went to work on the business side of medicine. For two years he advised Base State Longevity in Aspen, running performance programs for executives and professional athletes. Nearly all of them stayed, and most new clients came by referral.
 
