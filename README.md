@@ -8,6 +8,6 @@ In 2024 he joined Universal Neurological Care, a neurology practice in Jacksonvi
 
 Then came the startups. He joined the founding team of Frame Longevity, a concierge medicine membership in Aspen, and in 2026 became the founding commercial hire at VO Health, a proteomics startup out of Yale, where customers were reserving tests before there was a product to sell.
 
-Lately his attention has turned to investing. Decile Group chose him as a VC Lab fellow, one of about 300 from roughly 3,000 applicants, and he is a Merit Scholar in the Professional MBA at the University of Miami Herbert Business School, concentrating in finance and business economics. The problems he first met as a patient are now the ones he wants to back.
+Lately his attention has turned to investing and strategy. Decile Group chose him as a VC Lab fellow, one of about 300 from roughly 3,000 applicants, and he is a Merit Scholar in the Professional MBA at the University of Miami Herbert Business School, concentrating in finance and business economics. The problems he first met as a patient are still the ones he most wants to solve, whether by backing a company or helping one grow.
 
 [danbricker.live](https://danbricker.live) · [LinkedIn](https://www.linkedin.com/in/dan-bricker-/) · [Substack](https://substack.com/@danbricker1)
