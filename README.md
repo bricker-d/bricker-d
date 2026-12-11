@@ -2,7 +2,7 @@
 
 I work where clinical science meets the business of health care. Since 2024 I've run research operations at Universal Neurological Care in Jacksonville, where I built the clinic's research program from scratch and grew it to six concurrent studies. I'm also Director of Health Performance on the founding team at Frame Longevity, and an MBA candidate and Merit Scholar at the University of Miami Herbert Business School, concentrating in finance.
 
-My path here was a little unusual. I played three professional seasons in the USL, studied cognitive neuroscience and molecular biology at the University of Colorado Denver, and have since first-authored seven peer-reviewed papers on traumatic brain injury rehabilitation, autonomic regulation and metabolic health. In 2026 I built the business development function at VO Health, a proteomics company, ahead of its Series A, and was a Venture Capital Fellow with Decile Group, where I wrote sector investment memos and worked with limited partners on fund strategy.
+My path here was a little unusual. I played three seasons of professional soccer, studied cognitive neuroscience and molecular biology at the University of Colorado Denver, and have since first-authored seven peer-reviewed papers on traumatic brain injury rehabilitation, autonomic regulation and metabolic health. In 2026 I built the business development function at VO Health, a proteomics company, ahead of its Series A, and was a Venture Capital Fellow with Decile Group, where I wrote sector investment memos and worked with limited partners on fund strategy.
 
 ### What I pay attention to
 
